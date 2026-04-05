@@ -1,0 +1,27 @@
+# Python cache / bytecode
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+
+# Project-generated artifacts
+vector_stores/
+data/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+desktop.ini

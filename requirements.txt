@@ -1,0 +1,71 @@
+# ============================================================
+# Research Paper RAG System — Dependencies
+# ============================================================
+# Install all dependencies:
+#   pip install -r requirements.txt
+#
+# NOTE: faiss-cpu vs faiss-gpu
+#   - Use faiss-cpu for standard CPU-only environments (most laptops, Colab free)
+#   - Use faiss-gpu if you have a CUDA-compatible GPU
+#
+# NOTE: torch CPU vs GPU
+#   - The line below installs CPU-only PyTorch (smaller download, ~200MB)
+#   - For GPU: visit https://pytorch.org/get-started/locally/ for CUDA-specific command
+# ============================================================
+
+# ---- Core LangChain Framework ----
+langchain>=0.3.0
+langchain-community>=0.3.0
+langchain-core>=0.3.0
+langchain-text-splitters>=0.3.0
+
+# ---- LangChain HuggingFace Integration ----
+langchain-huggingface>=0.1.0
+
+# ---- LangChain ChromaDB Integration ----
+langchain-chroma>=0.1.0
+
+# ---- PDF Parsing ----
+# pypdf is the modern successor to PyPDF2 (used internally by PyPDFLoader)
+pypdf>=4.0.0
+
+# ---- Sentence Transformers (required by HuggingFaceEmbeddings) ----
+# Provides the underlying transformer-based embedding models
+sentence-transformers>=3.0.0
+
+# ---- Vector Databases ----
+# FAISS: Facebook AI Similarity Search (CPU version — for GPU use faiss-gpu)
+faiss-cpu>=1.8.0
+
+# ChromaDB: Open-source vector database with persistence and metadata filtering
+chromadb>=0.5.0
+
+# ---- LLM API Clients ----
+# Groq: Free API for LLaMA-3.1 and other open-source models
+groq>=0.9.0
+
+# ---- HTTP Client (for downloading papers) ----
+requests>=2.31.0
+
+# ---- HuggingFace Transformers (for local fallback LLM) ----
+transformers>=4.40.0
+
+# ---- PyTorch (CPU-only — required by sentence-transformers and transformers) ----
+# NOTE: For GPU support, replace this with the CUDA-specific install command:
+#   pip install torch --index-url https://download.pytorch.org/whl/cu121
+torch>=2.1.0
+
+# ---- Utility Libraries ----
+# tqdm: Progress bars for long-running operations
+tqdm>=4.65.0
+
+# numpy: Required by FAISS and sentence-transformers
+numpy>=1.24.0
+
+# accelerate: Required for efficient HuggingFace model loading
+accelerate>=0.27.0
+
+# ---- Optional: Jupyter Support ----
+# Uncomment if running in Jupyter notebooks
+# ipykernel>=6.0.0
+# ipywidgets>=8.0.0
